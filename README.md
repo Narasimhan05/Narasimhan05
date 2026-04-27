@@ -8,8 +8,8 @@
 <!-- PROFILE VIEWS COUNTER -->
 ![Profile Views](https://komarev.com/ghpvc/?username=Narasimhan05&color=00d4ff&style=flat-square&label=Profile+Views)
 [![GitHub followers](https://img.shields.io/github/followers/Narasimhan05?label=Followers&style=flat-square&color=00d4ff)](https://github.com/Narasimhan05)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin)](https://linkedin.com/in/YOUR_LINKEDIN_HERE)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-FF6B6B?style=flat-square&logo=netlify)](https://YOUR_NETLIFY_URL_HERE)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin)](https://linkedin.com/in/https://www.linkedin.com/in/narasimhan-s-8ba939253/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-FF6B6B?style=flat-square&logo=netlify)](https://https://narasimhans-portfolio.netlify.app/)
 
 </div>
 
@@ -81,7 +81,7 @@ Right now I'm targeting **SDE / Data / ML Engineering roles** and simultaneously
 > - Resolved CORS, 403, and Render cold-start issues in production
 > - **Stack:** Java · Spring Boot · React · MySQL · Render · Vercel
 
-[🔗 Live Demo](https://YOUR_VERCEL_URL) | [📁 Repo](#)
+[🔗 Live Demo](https://complaint-management-system-arph-p2sd52cc2.vercel.app/login) | [📁 Repo](#)
 
 ---
 
